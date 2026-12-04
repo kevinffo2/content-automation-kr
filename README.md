@@ -15,7 +15,11 @@
 - MIT 라이선스
 
 ## 사용법
+
+PyPI에서 설치합니다.
+
 ```bash
-git clone https://github.com/kevinffo2/content-automation-kr.git
-cd content-automation-kr
-python generate.py "황영웅 신곡"
+pip install content-automation-kr
+content-kr "황영웅 신곡"
+content-kr "AI automation" --lang en
+```
